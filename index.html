@@ -24,7 +24,7 @@ html{background:#32190f}body{background-color:#32190f}footer{background:#32190f}
 <footer><strong>Com carinho, Sueli Fialho</strong>12 de dezembro de 2026 · 13h</footer>
 <script>
 // CONFIGURAÇÃO: cole a URL /exec do Google Apps Script ou 'rsvp.php' (VPS).
-const CONFIG = { rsvpUrl: '', local: '' };
+const CONFIG = { rsvpUrl: 'https://script.google.com/macros/s/AKfycbxFpft8fQ3EKR2piRodo0Z7ltjF4L1fPMzKiJUA3hj2XXxJQ0mCHVGWvDeFQ4UWYxdL/exec', local: '' };
 const form=document.getElementById('rsvp'),status=document.getElementById('status');
 if(CONFIG.local.trim()){const el=document.getElementById('location');el.textContent='Local: '+CONFIG.local;el.hidden=false;}
 if(CONFIG.rsvpUrl.trim()) form.action=CONFIG.rsvpUrl;
